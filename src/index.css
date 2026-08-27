@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --color-cafe-cream: #FAF5EA;
+  --color-cafe-cream-light: #FFFDF9;
+  --color-cafe-cream-dark: #F3E9D7;
+  --color-cafe-espresso: #382013;
+  --color-cafe-espresso-dark: #25140A;
+  --color-cafe-espresso-light: #4D2D1B;
+  --color-cafe-mocha: #7A4E2D;
+  --color-cafe-caramel: #B88349;
+  --color-cafe-caramel-light: #D4A373;
+  --color-cafe-caramel-bg: #F7EFE1;
+  --color-cafe-border: #E8D9C5;
+  --color-cafe-border-light: #F2E8DA;
+  --color-cafe-text-dark: #2D1A10;
+  --color-cafe-text-muted: #7E6554;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #FAF5EA;
+  color: #2D1A10;
+}
+
+.font-cafe-title {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Custom Scrollbar styled for warm cafe theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3E9D7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4A373;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B88349;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  /* Hide navigation, headers, modal overlays, and action buttons during print */
+  #main-sidebar,
+  header,
+  #btn-reset-data,
+  #btn-batch-generate,
+  #btn-add-single-table,
+  #btn-print-all-stands,
+  .no-print,
+  button {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    background: transparent !important;
+    overflow: visible !important;
+  }
+
+  /* Optimize print grid for table stands */
+  #qr-generator-view .grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 16px !important;
+    page-break-inside: avoid;
+  }
+
+  [id^="table-stand-"] {
+    border: 1px solid #cbd5e1 !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    box-shadow: none !important;
+    margin-bottom: 12px !important;
+  }
+}
+

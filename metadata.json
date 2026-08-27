@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant POS & Management System",
+  "description": "Comprehensive Restaurant POS and Customer Kiosk with executive analytics including AOV, Prime Cost, Labor Cost %, Table Turnover Rate, RevPASH, and Menu Item Sales Report with unified warm cafe aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
